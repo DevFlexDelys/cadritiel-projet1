@@ -1,0 +1,68 @@
+/**
+ * Projet réalisé par Félix Sylvestre-Kentzinger
+ * © 2025 – Tous droits réservés
+ */
+/* Palette & base */
+:root{
+  --green-1:#2d572c;
+  --green-2:#4CAF50;
+  --green-3:#6ecf6f;
+  --bg:#0f1110;
+  --panel:#151915;
+  --border:#223122;
+  --text:#f5f7f5;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, Noto Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+
+.container{max-width:1100px;margin:0 auto;padding:20px}
+
+/* Navbar */
+.navbar{
+  background: linear-gradient(90deg, var(--green-1), var(--green-2));
+  padding:12px 20px; display:flex; align-items:center; justify-content:space-between;
+  position:sticky; top:0; z-index:20; box-shadow:0 4px 18px rgba(0,0,0,.25);
+}
+.navbar a{color:#fff;margin:0 10px;font-weight:600;opacity:.96}
+.navbar a:hover{opacity:1;text-decoration:underline}
+
+/* Footer */
+.footer{background: linear-gradient(90deg, var(--green-1), var(--green-2)); color:#fff; text-align:center; padding:12px; box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+
+/* Hero */
+.hero{position:relative;height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background-position:center;background-size:cover;background-repeat:no-repeat}
+.hero::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.45);backdrop-filter:blur(4px)}
+.hero .inner{position:relative;z-index:1;padding:0 20px}
+.hero h1{font-size:clamp(2rem,4vw,3.5rem);margin:0 0 16px}
+.hero p{font-size:clamp(1rem,2vw,1.25rem);margin:0 auto 28px;max-width:760px;line-height:1.7}
+
+/* Buttons 2025 */
+.btn{
+  background: linear-gradient(90deg, var(--green-2), var(--green-1));
+  color:#fff; padding:14px 28px; border:none; border-radius:40px; font-weight:700; cursor:pointer;
+  transition: all .28s ease; box-shadow:0 4px 15px rgba(0,0,0,.25); transform:scale(1);
+}
+.btn:hover{background: linear-gradient(90deg, var(--green-1), var(--green-2)); transform:scale(1.05); box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.btn.alt{background: linear-gradient(90deg, #1f3e1e, var(--green-2))}
+.btn.alt:hover{background: linear-gradient(90deg, var(--green-2), #1f3e1e)}
+
+/* Sections & gradients */
+.section{padding:40px 20px; background: linear-gradient(180deg, rgba(46,91,44,.12), rgba(0,0,0,0))}
+
+/* Grid & cards */
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px}
+.card{background:var(--panel); border:1px solid var(--border); border-radius:18px; padding:14px; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+.card:hover{transform: translateY(-2px); box-shadow:0 10px 24px rgba(0,0,0,.25); border-color:#2a4a2a}
+.card h3{margin:10px 0 6px}
+.card p{opacity:.95}
+.card .imgwrap{border-radius:14px; overflow:hidden}
+.card .imgwrap img{width:100%; height:auto; display:block; transition: transform .25s ease, box-shadow .25s ease}
+.card:hover .imgwrap img{transform:scale(1.03); box-shadow:0 10px 24px rgba(0,0,0,.20)}
+
+/* Tables */
+table{width:100%;border-collapse:collapse;margin:12px 0;background:#121412;border:1px solid var(--border)}
+th,td{padding:10px;border:1px solid var(--border);text-align:left}
+th{background:#1b261b}
